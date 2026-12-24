@@ -1,5 +1,5 @@
-// ë‹´ë‹¹: C
-// SOS ìš”ì²­Â·ê·€ê°€ ì™„ë£Œ API í•¨ìˆ˜
+// ´ã´ç: C
+// SOS ¿äÃ»¡¤±Í°¡ ¿Ï·á API ÇÔ¼ö
 import type { SafetyPhrases } from "@/entities/safety";
 import { apiClient } from "@/shared/lib/apiClient";
 
@@ -8,3 +8,6 @@ export const requestSos = () =>
 
 export const getSafetyPhrases = () =>
   apiClient<SafetyPhrases>("/api/safety-phrases");
+
+export const notifyArrival = () =>
+  apiClient<{ status: string }>("/api/arrival", { method: "POST" });
