@@ -13,5 +13,5 @@ export interface ReturnHistory {
   to: string;
   endedAt: string;
   distanceKm: number;
-  result: 'arrived' | 'sos';
+  result: "arrived" | "sos";
 }

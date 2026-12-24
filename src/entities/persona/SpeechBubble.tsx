@@ -1,8 +1,41 @@
-// ï¿½ë–ï¿½ë–¦: C | ï¿½ëµ¾æ´¹ëªƒì­: 07ì¨Œ17
-// TODO: æ´Ñ‹ì½
+// ´ã´ç: C | ÇÇ±×¸¶: 07¡¤17
+import type { Persona } from "./types";
 
-export interface SpeechBubbleProps {}
+export interface SpeechBubbleProps {
+  persona: Persona;
+}
 
-export function SpeechBubble(_props: SpeechBubbleProps) {
-  return <div>SpeechBubble</div>;
+export function SpeechBubble({ persona }: SpeechBubbleProps) {
+  return (
+    <div style={{ position: "relative", display: "inline-block" }}> 
+    {/* ²¿¸® ¸»Ç³¼± ±âÁØÀ¸·Î ºÙÀÌ´Â Æ² */}
+      <div
+        style={{
+          background: "#FFC700",
+          color: "#111827",
+          borderRadius: 16,
+          padding: "10px 16px",
+          fontSize: 13,
+          fontWeight: 600,
+          textAlign: "center",
+          lineHeight: 1.4,
+        }}
+      >
+        {persona.greeting}
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          left: "50%",
+          bottom: -8,
+          transform: "translateX(-50%)",
+          width: 0,
+          height: 0,
+          borderLeft: "8px solid transparent",
+          borderRight: "8px solid transparent",
+          borderTop: "10px solid #FFC700",
+        }}
+      />
+    </div>
+  );
 }
