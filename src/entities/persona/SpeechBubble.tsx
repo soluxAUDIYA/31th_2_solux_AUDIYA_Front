@@ -1,4 +1,4 @@
-// ´ã´ç: C | ÇÇ±×¸¶: 07¡¤17
+// ë‹´ë‹¹: C | í”¼ê·¸ë§ˆ: 07Â·17
 import type { Persona } from "./types";
 
 export interface SpeechBubbleProps {
@@ -8,7 +8,7 @@ export interface SpeechBubbleProps {
 export function SpeechBubble({ persona }: SpeechBubbleProps) {
   return (
     <div style={{ position: "relative", display: "inline-block" }}> 
-    {/* ²¿¸® ¸»Ç³¼± ±âÁØÀ¸·Î ºÙÀÌ´Â Æ² */}
+    {/* ê¼¬ë¦¬ ë§í’ì„  ê¸°ì¤€ìœ¼ë¡œ ë¶™ì´ëŠ” í‹€ */}
       <div
         style={{
           background: "#FFC700",

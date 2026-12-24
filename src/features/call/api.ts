@@ -1,5 +1,5 @@
-// ´ã´ç: C
-// SOS ¿äÃ»¡¤±Í°¡ ¿Ï·á API ÇÔ¼ö
+// ë‹´ë‹¹: C
+// SOS ìš”ì²­Â·ê·€ê°€ ì™„ë£Œ API í•¨ìˆ˜
 import type { SafetyPhrases } from "@/entities/safety";
 import { apiClient } from "@/shared/lib/apiClient";
 

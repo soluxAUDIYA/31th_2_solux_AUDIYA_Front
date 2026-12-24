@@ -1,4 +1,4 @@
-// ´ã´ç: C | 12¹ø È­¸é¡¤¸ğ´ŞÀÇ ¹öÆ° ¸ğ¾ç
+// ë‹´ë‹¹: C | 12ë²ˆ í™”ë©´Â·ëª¨ë‹¬ì˜ ë²„íŠ¼ ëª¨ì–‘
 import type { CSSProperties } from "react";
 
 const base: CSSProperties = {

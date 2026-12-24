@@ -1,11 +1,11 @@
-// ´ã´ç: C
-// ÀÀ´ä Çü½ÄÀº ¹é¿£µå API ¸í¼¼ ÈÄ
+// ë‹´ë‹¹: C
+// ì‘ë‹µ í˜•ì‹ì€ ë°±ì—”ë“œ API ëª…ì„¸ í›„
 import { http, HttpResponse } from "msw";
 
 export const callHandlers = [
   http.post("/api/sos", () => HttpResponse.json({ status: "sent" })),
   http.get("/api/safety-phrases", () =>
-    HttpResponse.json({ danger: "ÇÜ¹ö°Å", safe: "ºñ°¡ ¿À³×" }),
+    HttpResponse.json({ danger: "í–„ë²„ê±°", safe: "ë¹„ê°€ ì˜¤ë„¤" }),
   ),
   http.post("/api/arrival", () => HttpResponse.json({ status: "sent" })),
 ];
