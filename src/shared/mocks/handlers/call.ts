@@ -1,7 +1,10 @@
-// ë‹´ë‹¹: C
-// ì‘ë‹µ í˜•ì‹ì€ ë°±ì—”ë“œ API ëª…ì„¸ì— ë§žì¶° ìž‘ì„±í•˜ì„¸ìš”.
-import { http, HttpResponse } from 'msw';
+// ´ã´ç: C
+// ÀÀ´ä Çü½ÄÀº ¹é¿£µå API ¸í¼¼ ÈÄ
+import { http, HttpResponse } from "msw";
 
 export const callHandlers = [
-  http.post('/api/sos', () => HttpResponse.json({ status: 'sent' })),
+  http.post("/api/sos", () => HttpResponse.json({ status: "sent" })),
+  http.get("/api/safety-phrases", () =>
+    HttpResponse.json({ danger: "ÇÜ¹ö°Å", safe: "ºñ°¡ ¿À³×" }),
+  ),
 ];

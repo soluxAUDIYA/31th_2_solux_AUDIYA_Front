@@ -1,3 +1,10 @@
 // 담당: C
 // SOS 요청·귀가 완료 API 함수
-export {};
+import type { SafetyPhrases } from "@/entities/safety";
+import { apiClient } from "@/shared/lib/apiClient";
+
+export const requestSos = () =>
+  apiClient<{ status: string }>("/api/sos", { method: "POST" });
+
+export const getSafetyPhrases = () =>
+  apiClient<SafetyPhrases>("/api/safety-phrases");
