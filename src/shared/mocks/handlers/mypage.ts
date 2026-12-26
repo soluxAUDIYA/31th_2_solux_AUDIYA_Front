@@ -1,7 +1,14 @@
-// ë‹´ë‹¹: C
-// ì‘ë‹µ í˜•ì‹ì€ ë°±ì—”ë“œ API ëª…ì„¸ì— ë§ì¶° ì‘ì„±í•˜ì„¸ìš”.
-import { http, HttpResponse } from 'msw';
+// ´ã´ç: C
+// ÀÀ´ä Çü½ÄÀº ¹é¿£µå API ¸í¼¼
+import { http, HttpResponse } from "msw";
+
+let aiNames: Record<string, string> = {}; // »õ·Î°íÄ§ÇÏ¸é ÃÊ±âÈ­µÊ
 
 export const mypageHandlers = [
-  http.get('/api/me', () => HttpResponse.json({ nickname: 'ì •ì›Œë‹' })),
+  http.get("/api/me", () => HttpResponse.json({ nickname: "Á¤¿ö´×" })),
+  http.get("/api/ai-names", () => HttpResponse.json(aiNames)),
+  http.put("/api/ai-names", async ({ request }) => {
+    aiNames = (await request.json()) as Record<string, string>;
+    return HttpResponse.json(aiNames);
+  }),
 ];

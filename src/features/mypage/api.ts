@@ -1,5 +1,16 @@
-// ë‹´ë‹¹: C
-// ë‚´ ì •ë³´Â·ì—°ë½ì²˜Â·ì„¤ì • API í•¨ìˆ˜
+// ´ã´ç: C
+// ³» Á¤º¸¡¤¿¬¶ôÃ³¡¤¼³Á¤ API ÇÔ¼ö
+import type { PersonaId } from "@/entities/persona";
 import { apiClient } from "@/shared/lib/apiClient";
 
+export type AiNames = Partial<Record<PersonaId, string>>;
+
 export const getMe = () => apiClient<{ nickname: string }>("/api/me");
+
+export const getAiNames = () => apiClient<AiNames>("/api/ai-names");
+
+export const saveAiNames = (names: AiNames) =>
+  apiClient<AiNames>("/api/ai-names", {
+    method: "PUT",
+    body: JSON.stringify(names),
+  });
