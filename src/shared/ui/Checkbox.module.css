@@ -1,0 +1,31 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: 6.5px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-text-sub-2);
+}
+.on { color: var(--color-primary); }
+
+.native {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.native:focus-visible + .icon { outline: 2px solid var(--color-primary); outline-offset: 2px; border-radius: 50%; }
+
+.icon {
+  position: relative;
+  display: inline-flex;
+  width: 13px;
+  height: 13px;
+}
+.mark {
+  position: absolute;
+  left: 2px;
+  top: 3.5px;
+}
+.text { line-height: 1; }

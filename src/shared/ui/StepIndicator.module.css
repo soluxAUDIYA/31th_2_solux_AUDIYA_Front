@@ -1,0 +1,34 @@
+/* 피그마 기준: 화면 위에서 77px, 가운데 링 23px, 양쪽 점 9px(가장자리에서 약 43px) */
+.track {
+  position: relative;
+  height: 23px;
+  margin-top: 65px;
+}
+.line {
+  position: absolute;
+  top: 11px;
+  height: 1px;
+  background: var(--color-primary);
+}
+.left { left: 0; right: 50%; }
+.right { left: 50%; right: 0; }
+.muted { background: var(--color-line-muted); }
+
+.dot {
+  position: absolute;
+  top: 7px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.dotLeft { left: 43px; }
+.dotRight { right: 36px; }
+.dotDone { background: var(--color-primary-muted); }
+.dotMuted { background: var(--color-line-muted); }
+
+.active {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}

@@ -1,0 +1,25 @@
+.header { text-align: center; }
+.left { text-align: left; }
+.title {
+  font-size: 21px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+  color: var(--color-text);
+  white-space: pre-line;
+}
+.description {
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  line-height: 1.25;
+  color: var(--color-text-sub);
+  white-space: pre-line;
+}
+.sub2 { color: var(--color-text-sub-2); }
+.eyebrow {
+  margin-bottom: 7px;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+}
+.danger { color: var(--color-danger); }
+.safe { color: var(--color-safe); }

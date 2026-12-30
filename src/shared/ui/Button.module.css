@@ -1,0 +1,21 @@
+.button {
+  width: 100%;
+  height: var(--button-height);
+  border: none;
+  border-radius: var(--radius-button);
+  font-size: 15px;
+  font-weight: var(--fw-medium);
+  line-height: 1;
+}
+.button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.primary { background: var(--color-primary); color: var(--color-text-on-primary); }
+
+.light,
+.dark { font-size: 16px; font-weight: var(--fw-semibold); }
+.light { background: #fff; color: var(--color-text-on-primary); }
+.dark {
+  background: var(--color-bg);
+  color: var(--color-text-disabled);
+  border: 1px solid var(--color-text-disabled);
+}

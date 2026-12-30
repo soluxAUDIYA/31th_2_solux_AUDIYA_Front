@@ -1,0 +1,50 @@
+.field { display: flex; flex-direction: column; }
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 14px;
+  margin-bottom: 7px;
+  padding-left: 1px;
+}
+.label {
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-text-sub);
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: var(--field-height);
+  padding: 0 12px 0 16px;
+  background: var(--color-surface);
+  border: 0.7px solid transparent;
+  border-radius: var(--radius-field);
+}
+.boxError { border-color: var(--color-danger); }
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: var(--fw-regular);
+  color: var(--color-text);
+}
+.input::placeholder { color: var(--color-text-sub); }
+
+.suffix { display: flex; align-items: center; gap: 8px; }
+
+.error {
+  margin-top: 7px;
+  padding-left: 4px;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-danger);
+}

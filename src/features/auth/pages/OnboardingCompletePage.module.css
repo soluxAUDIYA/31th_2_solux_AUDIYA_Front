@@ -1,0 +1,41 @@
+/* 피그마 05: 제목 251px, 부엉이 324px(201×201), 설명 536px */
+.screen {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--color-bg-deep);
+}
+.step { position: relative; }
+.content {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 163px;
+}
+.title {
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--color-bg-brand);
+}
+.owl {
+  margin-top: 43px;
+  transform: scaleX(-1);
+  object-fit: cover;
+}
+.text {
+  margin-top: 11px;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  line-height: 1.2;
+  text-align: center;
+  color: var(--color-text-sub-2);
+}
+.footer {
+  position: relative;
+  padding: 24px 26px max(69px, env(safe-area-inset-bottom)) 38.5px;
+}
+.button.button { background: var(--color-bg-brand); }

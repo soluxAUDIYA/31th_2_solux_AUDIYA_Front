@@ -1,0 +1,11 @@
+/* 피그마 03: 제목 108px, 첫 라벨 232px, 라벨 간격 96px */
+.header { margin-top: 20px; }
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 29px;
+  margin-top: 61px;
+  padding-right: 13px;
+  margin-left: -1.3px;
+}

@@ -1,0 +1,17 @@
+.timeline { padding: 0 11px; }
+.title {
+  margin-bottom: 7px;
+  font-size: 13px;
+  font-weight: var(--fw-regular);
+  color: var(--color-text);
+}
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  line-height: 1.2;
+  color: var(--color-text-sub-2);
+}
+.time { margin-right: 8px; font-variant-numeric: tabular-nums; }

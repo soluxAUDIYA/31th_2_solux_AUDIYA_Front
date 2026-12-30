@@ -1,0 +1,8 @@
+.sky { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.cloud { position: absolute; }
+/* inset: top right bottom left (피그마 값) */
+.c1 { top: 50.84%; right: 6.48%; bottom: 42.11%; left: 61.91%; transform: scaleX(-1); }
+.c2 { top: 68.02%; right: 72.35%; bottom: 24.24%; left: -7.22%; }
+.c3 { top: 43.04%; right: -22.77%; bottom: 45.55%; left: 74.46%; transform: scaleX(-1); }
+.c4 { top: 19.99%; right: 43.74%; bottom: 68.6%; left: 7.95%; transform: scaleX(-1); }
+.moon { position: absolute; top: 116px; left: 73.9%; }

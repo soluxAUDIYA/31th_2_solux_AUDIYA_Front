@@ -1,0 +1,9 @@
+/* 피그마 19-B: 상단 72px, 지도 184px, 카드 357px */
+.screen {
+  flex: 1;
+  min-height: 100dvh;
+  padding: 72px 37px 48px 23px;
+  background: var(--color-bg);
+}
+.map { margin-top: 37px; }
+.stats { margin-top: 25px; margin-right: -1px; margin-left: 2px; }

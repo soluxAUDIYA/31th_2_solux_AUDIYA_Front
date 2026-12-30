@@ -1,0 +1,13 @@
+/* 피그마 04-1: 제목 44px, 첫 라벨 92px */
+.form { margin-top: 18px; padding: 0 0 0 4px; }
+.footer { display: flex; flex-direction: column; gap: 14px; }
+.remove {
+  align-self: center;
+  padding: 0;
+  border: none;
+  background: none;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-text-sub);
+  text-decoration: underline;
+}

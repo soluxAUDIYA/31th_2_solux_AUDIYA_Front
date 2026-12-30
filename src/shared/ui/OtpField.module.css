@@ -1,0 +1,18 @@
+.resend {
+  padding: 0;
+  border: none;
+  background: none;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-text-sub);
+}
+.resend:disabled { opacity: 0.4; }
+
+/* 피그마: 확인 버튼 왼쪽의 노란 남은 시간 (2:31) */
+.timer {
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-bg-brand);
+  font-variant-numeric: tabular-nums;
+}
+.timerExpired { color: var(--color-text-sub); }

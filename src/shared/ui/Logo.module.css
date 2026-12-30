@@ -1,0 +1,3 @@
+.logo { position: relative; flex: none; }
+.pin { position: absolute; left: 0; }
+.text { position: absolute; top: 0; object-fit: contain; object-position: bottom; }

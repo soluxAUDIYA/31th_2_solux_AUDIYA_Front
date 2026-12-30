@@ -5,7 +5,7 @@ import { MobileLayout } from './layouts/MobileLayout';
 import { DevIndexPage } from './DevIndexPage';
 import { ROUTES } from './routes';
 import { StartPage, PermissionPage, IdentityVerifyPage, AccountCreatePage, EmergencySetupPage, GuardianVerifyPage, OnboardingCompletePage, LoginPage, ResetVerifyPage, ResetPasswordPage } from '@/features/auth/pages';
-import { GuardianSosStatusPage, GuardianSafeReturnPage } from '@/features/guardian/pages';
+import { GuardianAlertPage, GuardianSosStatusPage, GuardianSafeReturnPage } from '@/features/guardian/pages';
 import { HomePage, DestinationSearchPage, FavoritesPage, FavoriteRegisterPage, RouteSelectPage, ReturnProgressPage, RouteDeviationPage } from '@/features/home/pages';
 import { AiCallPage, SafetyCheckPage, ArrivalCompletePage } from '@/features/call/pages';
 import { MyPage, ContactManagePage, SafetySettingPage, AiSettingPage } from '@/features/mypage/pages';
@@ -25,6 +25,7 @@ export const router = createBrowserRouter([
       { path: ROUTES.LoginPage, element: <LoginPage /> },
       { path: ROUTES.ResetVerifyPage, element: <ResetVerifyPage /> },
       { path: ROUTES.ResetPasswordPage, element: <ResetPasswordPage /> },
+      { path: ROUTES.GuardianAlertPage, element: <GuardianAlertPage /> },
       { path: ROUTES.GuardianSosStatusPage, element: <GuardianSosStatusPage /> },
       { path: ROUTES.GuardianSafeReturnPage, element: <GuardianSafeReturnPage /> },
       // ---- B ----

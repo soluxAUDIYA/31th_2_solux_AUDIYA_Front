@@ -1,0 +1,14 @@
+/* 피그마 19-A: 상단 72px, 카드 175px, 지도 319px, 주소 485px, 타임라인 584px, 버튼 723px */
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--color-bg);
+}
+.content { flex: 1; padding: 72px 37px 0 23px; }
+.cause { margin-top: 33px; }
+.map { margin-top: 21px; }
+.address { margin-top: 18px; }
+.timeline { margin-top: 67px; }
+.footer { padding: 40px 25px max(75px, env(safe-area-inset-bottom)) 39px; }

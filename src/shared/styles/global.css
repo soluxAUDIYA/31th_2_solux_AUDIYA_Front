@@ -1,14 +1,22 @@
 *, *::before, *::after { box-sizing: border-box; }
-html, body, #root { height: 100%; margin: 0; }
+html, body, #root { min-height: 100%; margin: 0; }
 body {
   background: #000;
   color: var(--color-text);
   font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
 }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+p, h1, h2 { margin: 0; }
+
 .mobile-frame {
+  position: relative;
   max-width: var(--frame-width);
-  min-height: 100%;
+  min-height: 100dvh;
   margin: 0 auto;
   background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
 }
-.page { padding: var(--space-4); }
+.page { padding: 16px; }
