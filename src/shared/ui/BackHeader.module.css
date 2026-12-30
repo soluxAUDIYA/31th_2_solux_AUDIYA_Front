@@ -1,0 +1,23 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  margin-top: 40px;
+  padding-left: 0;
+}
+.back {
+  flex: none;
+  display: flex;
+  padding: 0;
+  margin-left: -4px;
+  border: none;
+  background: none;
+}
+.back img { transform: rotate(-90deg); }
+.title {
+  font-size: 21px;
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+  color: var(--color-text);
+}

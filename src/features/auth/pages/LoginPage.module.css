@@ -1,0 +1,40 @@
+/* 피그마 06-1: 제목 117px, 첫 라벨 243px, 체크 418px, 링크 521px */
+.header { margin-top: 29px; }
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 62px;
+  padding-left: 1px;
+}
+.keep { margin-top: -2px; padding-left: 14px; }
+
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 88px;
+}
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: none;
+  background: none;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-text);
+}
+.reset { color: var(--color-primary); }
+.divider { width: 1px; height: 15px; background: var(--color-text); }
+
+.notice {
+  margin-bottom: -8px;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  text-align: center;
+  color: var(--color-primary);
+}

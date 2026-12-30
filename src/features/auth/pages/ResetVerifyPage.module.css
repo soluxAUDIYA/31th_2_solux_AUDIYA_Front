@@ -1,0 +1,10 @@
+/* 피그마 06-2: 제목 106px(2줄), 설명 169px, 라벨 241·329px */
+.header { margin-top: 18px; }
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  margin-top: 58px;
+  padding: 0 6px 0 5px;
+}
+.button.button { font-size: 16px; font-weight: var(--fw-semibold); }

@@ -1,0 +1,24 @@
+.section { display: flex; flex-direction: column; }
+.title, .subLabel {
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-text-sub);
+  padding-left: 4px;
+}
+.subLabel { margin-top: 13px; margin-bottom: 4px; }
+.list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.add {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  width: 100%;
+  height: 33px;
+  margin-top: 12px;
+  padding: 0 11px;
+  border: 1px dashed var(--color-dashed);
+  border-radius: var(--radius-field);
+  background: none;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-border);
+}

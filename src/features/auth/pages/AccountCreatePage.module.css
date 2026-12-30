@@ -1,0 +1,10 @@
+/* 피그마 03: 제목 108px, 라벨 179·277·375px */
+.header { margin-top: 20px; }
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 31px;
+  margin-top: 46px;
+  padding-right: 13px;
+  margin-left: -1.3px;
+}

@@ -1,0 +1,19 @@
+/* 피그마 04-1: 라벨 92·188·270, 안내 문구 381 */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.notice {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4px;
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  line-height: 1.2;
+  text-align: center;
+  color: var(--color-primary);
+}
+.notice img { flex: none; }

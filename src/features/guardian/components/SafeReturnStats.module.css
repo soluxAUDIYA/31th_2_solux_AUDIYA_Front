@@ -1,0 +1,43 @@
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.card { padding: 13px 18px 15px; background: var(--color-surface); }
+.numbers {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  min-height: 69px;
+  padding: 10px 14px;
+}
+.stat { display: flex; align-items: baseline; gap: 6px; }
+.statLabel { font-size: 10px; font-weight: var(--fw-extralight); color: var(--color-text-sub-2); }
+.statValue {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+  color: #fffefc;
+}
+.statValue small { font-size: 10px; font-weight: 700; margin-left: 1px; }
+.cardTitle { font-size: 13px; font-weight: var(--fw-regular); color: var(--color-text); }
+.facilities {
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-text-sub-2);
+}
+.facilities span + span::before {
+  content: '';
+  display: inline-block;
+  width: 1px;
+  height: 11px;
+  margin: 0 6px;
+  vertical-align: -1px;
+  background: var(--color-text-sub-2);
+}
+.message {
+  margin-top: 8px;
+  padding: 7px 11px;
+  border-radius: 3px;
+  background: var(--color-bg-deep);
+  font-size: 12px;
+  font-weight: var(--fw-light);
+  color: var(--color-text-sub-2);
+}

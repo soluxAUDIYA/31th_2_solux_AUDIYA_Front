@@ -1,0 +1,8 @@
+.map {
+  display: block;
+  width: 100%;
+  aspect-ratio: 342 / 148;
+  border-radius: var(--radius-field);
+  object-fit: cover;
+  background: var(--color-surface);
+}

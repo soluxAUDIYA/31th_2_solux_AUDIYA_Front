@@ -1,9 +1,21 @@
 // 담당: A
-// variant: primary | secondary | danger
-// TODO: 구현
+// variant
+//  - primary: 노란 버튼 (02·03·06-1 하단 버튼)
+//  - light:   흰 버튼 (01 로그인)
+//  - dark:    남색 + 회색 테두리 (01 회원가입)
+import type { ButtonHTMLAttributes } from 'react';
+import styles from './Button.module.css';
 
-export interface ButtonProps {}
+export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+  variant?: 'primary' | 'light' | 'dark';
+}
 
-export function Button(_props: ButtonProps) {
-  return <div>Button</div>;
+export function Button({ variant = 'primary', className, type = 'button', ...rest }: ButtonProps) {
+  return (
+    <button
+      type={type}
+      className={[styles.button, styles[variant], className].filter(Boolean).join(' ')}
+      {...rest}
+    />
+  );
 }
