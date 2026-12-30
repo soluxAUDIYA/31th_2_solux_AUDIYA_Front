@@ -23,6 +23,13 @@
   --radius-field: 9px;
   --radius-button: 13px;
   --radius-pill: 10.4px;
+  --radius-md: 12px;              /* 11~14·17 화면에서 사용 */
+
+  /* 간격 (11~14·17 화면, Modal에서 사용) */
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
 
   /* 크기 */
   --field-height: 46px;
