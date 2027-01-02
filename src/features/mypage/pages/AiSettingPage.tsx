@@ -1,5 +1,5 @@
-// ´ã´ç: C | ÇÇ±×¸¶: 17
-// ÀÌ¸§¸¸ º¯°æ °¡´É (Æä¸£¼Ò³ª ¼±ÅÃÀº 07 È¨¿¡¼­)
+// ë‹´ë‹¹: C | í”¼ê·¸ë§ˆ: 17
+// ì´ë¦„ë§Œ ë³€ê²½ ê°€ëŠ¥ (í˜ë¥´ì†Œë‚˜ ì„ íƒì€ 07 í™ˆì—ì„œ)
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { PERSONAS, PersonaAvatar } from "@/entities/persona";
@@ -26,7 +26,7 @@ export function AiSettingPage() {
   useEffect(() => {
     getAiNames()
       .then(setNames)
-      .catch(() => setMessage("ÀúÀåµÈ ÀÌ¸§À» ºÒ·¯¿ÀÁö ¸øÇß¾î¿ä"));
+      .catch(() => setMessage("ì €ì¥ëœ ì´ë¦„ì„ ë¶ˆëŸ¬ì˜¤ì§€ ëª»í–ˆì–´ìš”"));
   }, []);
 
   const move = (step: number) =>
@@ -35,9 +35,9 @@ export function AiSettingPage() {
   const save = async () => {
     try {
       await saveAiNames(names);
-      setMessage("ÀúÀåÇß¾î¿ä");
+      setMessage("ì €ì¥í–ˆì–´ìš”");
     } catch {
-      setMessage("ÀúÀåÇÏÁö ¸øÇß¾î¿ä. ´Ù½Ã ½ÃµµÇØ ÁÖ¼¼¿ä");
+      setMessage("ì €ì¥í•˜ì§€ ëª»í–ˆì–´ìš”. ë‹¤ì‹œ ì‹œë„í•´ ì£¼ì„¸ìš”");
     }
   };
 
@@ -63,13 +63,13 @@ export function AiSettingPage() {
       >
         <button
           type="button"
-          aria-label="µÚ·Î°¡±â"
+          aria-label="ë’¤ë¡œê°€ê¸°"
           onClick={() => navigate(-1)}
           style={{ ...arrowStyle, color: "var(--color-text)" }}
         >
-          ?
+          &lsaquo;
         </button>
-        <h1 style={{ fontSize: 18 }}>ÀÌ¸§À» º¯°æÇØÁÖ¼¼¿ä</h1>
+        <h1 style={{ fontSize: 18 }}>ì´ë¦„ì„ ë³€ê²½í•´ì£¼ì„¸ìš”</h1>
       </header>
 
       <p
@@ -91,14 +91,14 @@ export function AiSettingPage() {
       >
         <button
           type="button"
-          aria-label="ÀÌÀü"
+          aria-label="ì´ì „"
           style={arrowStyle}
           onClick={() => move(-1)}
         >
-          ?
+          &lsaquo;
         </button>
         <input
-          aria-label="AI ÀÌ¸§"
+          aria-label="AI ì´ë¦„"
           value={name}
           maxLength={10}
           onChange={(e) => {
@@ -118,11 +118,11 @@ export function AiSettingPage() {
         />
         <button
           type="button"
-          aria-label="´ÙÀ½"
+          aria-label="ë‹¤ìŒ"
           style={arrowStyle}
           onClick={() => move(1)}
         >
-          ?
+          &lsaquo;
         </button>
       </div>
       <small style={{ color: "var(--color-text-sub)" }}>
@@ -144,7 +144,7 @@ export function AiSettingPage() {
       </div>
 
       <p role="status" style={{ marginTop: "auto", minHeight: 20 }}>
-        {invalid ? "ÀÌ¸§À» ÀÔ·ÂÇØ ÁÖ¼¼¿ä" : message}
+        {invalid ? "ì´ë¦„ì„ ì…ë ¥í•´ ì£¼ì„¸ìš”" : message}
       </p>
       <button
         type="button"
@@ -162,7 +162,7 @@ export function AiSettingPage() {
           opacity: invalid ? 0.5 : 1,
         }}
       >
-        ÀúÀå
+        ì €ì¥
       </button>
     </main>
   );

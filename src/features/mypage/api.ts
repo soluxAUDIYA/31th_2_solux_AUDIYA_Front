@@ -1,6 +1,7 @@
-// ´ã´ç: C
-// ³» Á¤º¸¡¤¿¬¶ôÃ³¡¤¼³Á¤ API ÇÔ¼ö
+// ë‹´ë‹¹: C
+// ë‚´ ì •ë³´Â·ì—°ë½ì²˜Â·ì„¤ì • API í•¨ìˆ˜
 import type { PersonaId } from "@/entities/persona";
+import type { SafetyPhrases, Sensitivity } from "@/entities/safety";
 import { apiClient } from "@/shared/lib/apiClient";
 
 export type AiNames = Partial<Record<PersonaId, string>>;
@@ -13,4 +14,45 @@ export const saveAiNames = (names: AiNames) =>
   apiClient<AiNames>("/api/ai-names", {
     method: "PUT",
     body: JSON.stringify(names),
+  });
+
+export interface SafetySettings extends SafetyPhrases {
+  soundLevel: Sensitivity;
+  routeLevel: Sensitivity;
+}
+
+export const getSafetySettings = () =>
+  apiClient<SafetySettings>("/api/safety-phrases");
+
+export const saveSafetySettings = (settings: SafetySettings) =>
+  apiClient<SafetySettings>("/api/safety-phrases", {
+    method: "PUT",
+    body: JSON.stringify(settings),
+  });
+
+export interface Contact {
+  id: string;
+  name: string;
+  phone: string;
+  sms: boolean;
+}
+
+export const getContacts = () => apiClient<Contact[]>("/api/contacts");
+
+export const saveContacts = (contacts: Contact[]) =>
+  apiClient<Contact[]>("/api/contacts", {
+    method: "PUT",
+    body: JSON.stringify(contacts),
+  });
+
+export const sendContactCode = (phone: string) =>
+  apiClient<{ status: string }>("/api/contacts/code", {
+    method: "POST",
+    body: JSON.stringify({ phone }),
+  });
+
+export const checkContactCode = (phone: string, code: string) =>
+  apiClient<{ verified: boolean }>("/api/contacts/verify", {
+    method: "POST",
+    body: JSON.stringify({ phone, code }),
   });
