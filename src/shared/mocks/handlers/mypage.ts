@@ -1,14 +1,28 @@
-// ´ã´ç: C
-// ÀÀ´ä Çü½ÄÀº ¹é¿£µå API ¸í¼¼
-import { http, HttpResponse } from "msw";
+// ë‹´ë‹¹: C
+// ì‘ë‹µ í˜•ì‹ì€ ë°±ì—”ë“œ API ëª…ì„¸ì— ë§ì¶° ì‘ì„±í•˜ì„¸ìš”.
+import { http, HttpResponse, type JsonBodyType } from "msw";
 
-let aiNames: Record<string, string> = {}; // »õ·Î°íÄ§ÇÏ¸é ÃÊ±âÈ­µÊ
+// ìƒˆë¡œê³ ì¹¨í•˜ë©´ ì´ˆê¸°í™”ë¨
+let aiNames: JsonBodyType = {};
+let contacts: JsonBodyType = [
+  { id: "1", name: "ì—„ë§ˆ", phone: "01000000000", sms: true },
+];
 
 export const mypageHandlers = [
-  http.get("/api/me", () => HttpResponse.json({ nickname: "Á¤¿ö´×" })),
+  http.get("/api/me", () => HttpResponse.json({ nickname: "ì •ì›Œë‹" })),
   http.get("/api/ai-names", () => HttpResponse.json(aiNames)),
   http.put("/api/ai-names", async ({ request }) => {
-    aiNames = (await request.json()) as Record<string, string>;
+    aiNames = await request.json();
     return HttpResponse.json(aiNames);
+  }),
+  http.get("/api/contacts", () => HttpResponse.json(contacts)),
+  http.put("/api/contacts", async ({ request }) => {
+    contacts = await request.json();
+    return HttpResponse.json(contacts);
+  }),
+  http.post("/api/contacts/code", () => HttpResponse.json({ status: "sent" })),
+  http.post("/api/contacts/verify", async ({ request }) => {
+    const { code } = (await request.json()) as { code: string };
+    return HttpResponse.json({ verified: code === "123456" }); // í…ŒìŠ¤íŠ¸ìš© ì¸ì¦ë²ˆí˜¸
   }),
 ];
